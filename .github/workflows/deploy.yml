@@ -4,9 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  # Rebuild every 6 hours so the Hugging Face numbers and model list stay current.
+  # Rebuild every hour so the Hugging Face numbers and model list stay current.
   schedule:
-    - cron: "40 */6 * * *"
+    - cron: "40 * * * *"
 
 permissions:
   contents: write
