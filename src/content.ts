@@ -9,7 +9,7 @@ export const person = {
   now: "Student assistant at IIKT, Otto-von-Guericke University Magdeburg",
   study: "M.Sc. Digital Engineering, Otto-von-Guericke University Magdeburg",
   lede: "I design and build software products end to end: the model, the backend, the app and the screen you touch.",
-  github: "https://github.com/HarshaVardhan3002",
+  github: "https://github.com/HV3002",
   huggingface: "https://huggingface.co/Harsha001",
   linkedin: "https://www.linkedin.com/in/sai-harshavardhan-ai",
   /** Public booking page (Google Calendar appointment schedule). Empty = "Hire me" opens LinkedIn. */
@@ -81,7 +81,7 @@ export const channels: Channel[] = [
     stat: { value: "3", label: "desktop platforms: Windows, macOS and Linux" },
     kind: "Desktop AI assistant · Rust, Svelte, Tauri",
     guide: "A utility island at the top of the screen with a local AI assistant that can see, listen and act.",
-    repo: "https://github.com/HarshaVardhan3002/Nimbus_revanced",
+    repo: "https://github.com/HV3002/Nimbus_revanced",
     video: "media/tv-nimbus-1.0.mp4",
   },
   {
@@ -93,7 +93,7 @@ export const channels: Channel[] = [
     stat: { value: "Local", label: "speech to text on your own PC (Sherpa-ONNX)" },
     kind: "AI meeting overlay · Electron",
     guide: "A local-first overlay that sees your screen and hears your meeting.",
-    repo: "https://github.com/HarshaVardhan3002/nimbus",
+    repo: "https://github.com/HV3002/nimbus",
     video: "media/tv-nimbus-electron.mp4",
   },
   {
@@ -105,7 +105,7 @@ export const channels: Channel[] = [
     stat: { value: "744B", label: "parameters, on one home PC" },
     kind: "MoE inference on a home PC · C, HIP",
     guide: "A 744-billion-parameter model on consumer hardware, with my GPU backend for AMD on Windows.",
-    repo: "https://github.com/HarshaVardhan3002/zunzun",
+    repo: "https://github.com/HV3002/zunzun",
     teletext: [
       "{w}colibri by JustVugg runs GLM-5.2, a",
       "{w}744B mixture-of-experts model, on a",
@@ -156,7 +156,7 @@ export const channels: Channel[] = [
     stat: { value: "27", label: "training runs, compared on a Pareto front" },
     kind: "Network research · Python, MAPPO",
     guide: "Agents that pick network paths without a central oracle, plus SCIONfit to test them.",
-    repo: "https://github.com/HarshaVardhan3002/MARL_path_selector",
+    repo: "https://github.com/HV3002/MARL_path_selector",
     teletext: [
       "{w}SCION networks offer many paths.",
       "{w}Which one should traffic take?",

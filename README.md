@@ -1,6 +1,6 @@
 # Sai Harshavardhan
 
-My personal site: **https://harshavardhan3002.github.io**
+My personal site: **https://hv3002.github.io**
 
 The whole browser window is a CRT television. The menu is a wall of live channels; pick one and it grows until it fills the tube as that project's page. Scroll past the end, press Escape or Back, and it shrinks back into its tile.
 

@@ -24,7 +24,7 @@ export type TreeGroup = { path: string; note: string; items: { name: string; not
 
 export type Page = { ch: number; blocks: Block[] };
 
-const GH = "https://github.com/HarshaVardhan3002";
+const GH = "https://github.com/HV3002";
 const HF = "https://huggingface.co/Harsha001";
 
 // Live Hugging Face numbers, fetched at build time (see scripts/hf-stats.mjs).
@@ -564,7 +564,7 @@ const raw: Page[] = [
             title: "Namma Office",
             sub: "A paid office suite for Windows: sheets, documents and PDF, with Kannada typing, licence keys and signed automatic updates. Built on storytold's open-source apps.",
             meta: "Rust",
-            href: "https://harshavardhan3002.github.io/namma-office-downloads/",
+            href: "https://hv3002.github.io/namma-office-downloads/",
           },
           {
             title: "Daimon",
