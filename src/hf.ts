@@ -1,9 +1,9 @@
 // Written by scripts/hf-stats.mjs before each build. Do not edit by hand.
 export const hf = {
-  "synced": "2026-12-15",
+  "synced": "2026-12-16",
   "models": 54,
   "downloads": 209619,
-  "likes": 95,
+  "likes": 96,
   "followers": 25,
   "repos": {
     "DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-StrixHalo-GGUF": 45345,
@@ -89,6 +89,10 @@ export const hf = {
     "Inkling-2-Mini-Uncensored-ROCmFPX": {
       "tag": "text-generation",
       "created": "2026-11-21"
+    },
+    "DeepSeek-V4.1-Flash-1214-Uncensored-1-DGX-StrixHalo-GGUF": {
+      "tag": "text-generation",
+      "created": "2026-12-14"
     },
     "MiniCPM-V-4.7-35B-A3B-ROCmFPX": {
       "tag": "text-generation",
@@ -273,10 +277,6 @@ export const hf = {
     "cellgemma-e4b-ROCmFPX": {
       "tag": "text-generation",
       "created": "2026-12-08"
-    },
-    "DeepSeek-V4.1-Flash-1214-Uncensored-1-DGX-StrixHalo-GGUF": {
-      "tag": "text-generation",
-      "created": "2026-12-14"
     }
   }
 } as const;
